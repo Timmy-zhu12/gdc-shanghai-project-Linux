@@ -1,6 +1,6 @@
-# CardioConsult Linux Edition
+# CardioConsult Linux 版中文说明
 
-CardioConsult Linux Edition 是基于 PC 正确率强化版制作的 Linux 桌面版本。它保留 PC 端主要功能：多文件导入、PNG/JPG/TIFF/HEIC、DICOM/DCOM、多帧动图、常见视频格式、本地规则后备、离线 Gemma4 4B GGUF 推理接口，以及基于 CAMUS 测试结果加入的 B-mode 低 EF 校准。
+CardioConsult Linux 版是基于 PC 正确率强化版制作的 Linux 桌面版本。它保留 PC 端主要功能：多文件导入、PNG/JPG/TIFF/HEIC、DICOM/DCOM、多帧动图、常见视频格式、本地规则后备、离线 Gemma4 4B GGUF 推理接口，以及基于 CAMUS 测试结果加入的 B-mode 低 EF 校准。
 
 > 本项目是医学教学、基层参考和比赛原型工具，不是医疗器械，不作为临床最终诊断、治疗建议或医嘱。
 
@@ -132,6 +132,6 @@ CAMUS 250 case 复验结果见 [ACCURACY_IMPROVEMENT_REPORT.md](ACCURACY_IMPROVE
 
 这些内容已由 `.gitignore` 排除。需要共享模型或数据时，应使用单独授权渠道。
 
-## License
+## 许可证
 
 本仓库原创代码、脚本、UI、配置与文档采用 Apache License 2.0，详见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。
